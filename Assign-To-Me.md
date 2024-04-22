@@ -12,5 +12,11 @@
 ### Usage
 This class will be used to assign single or multiple records to the logged-in user.
 
-## Methods
+### Methods
+1. `updateOwnership(recordIds, sObjName)`
+
+     1. **Signature** 
+         `public static String updateOwnership(List<Id> recordIds, String sObjName)`
+     2. **Parameter**
+    
 

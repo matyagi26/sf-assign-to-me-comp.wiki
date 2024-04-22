@@ -17,6 +17,27 @@ This class will be used to assign single or multiple records to the logged-in us
 
      1. **Signature** 
          `public static String updateOwnership(List<Id> recordIds, String sObjName)`
+
      2. **Parameter**
-    
+          1. `recordIds` Type: List<Id>
+          2. `sObjName` Type: String
+
+     3.** Return Value**
+          1. String
+
+     4.**Usage **
+          This method will receive the list of Ids and the Object Name. It will process those Ids accordingly and will update the owner in the database. 
+          After processing the records, it will return the String output or the Error.
+
+## Lightening web Component 
+
+### Files
+
+ 1. sHL_AssignToMeComp.js
+ 2. sHL_AssignToMeComp.html
+ 3. sHL_AssignToMeComp.js-meta.xml
+
+
+
+
 

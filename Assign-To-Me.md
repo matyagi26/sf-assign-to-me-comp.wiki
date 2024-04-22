@@ -22,10 +22,10 @@ This class will be used to assign single or multiple records to the logged-in us
           1. `recordIds` Type: List<Id>
           2. `sObjName` Type: String
 
-     3. ** Return Value**
+     3. **Return Value**
           1. String
 
-     4. **Usage **
+     4. **Usage**
           This method will receive the list of Ids and the Object Name. It will process those Ids accordingly and will update the owner in the database. 
           After processing the records, it will return the String output or the Error.
 
